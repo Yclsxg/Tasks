@@ -29,15 +29,15 @@
 
 3️⃣阶段三
 
-[阶段三内容]
+[阶段三内容](https://github.com/Yclsxg/Tasks/tree/main/%E9%98%B6%E6%AE%B5%E4%B8%89)
 
-[HTML学习笔记]
+[HTML学习笔记](https://github.com/Yclsxg/Tasks/blob/main/%E9%98%B6%E6%AE%B5%E4%B8%89/%23%20%20HTML%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0%F0%9F%A7%90.md)
 
-[CSS 学习笔记]
+[CSS 学习笔记](https://github.com/Yclsxg/Tasks/blob/main/%E9%98%B6%E6%AE%B5%E4%B8%89/CSS%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0%F0%9F%A7%90.md)
 
-[JavaScript 学习笔记]
+[JavaScript 学习笔记](https://github.com/Yclsxg/Tasks/blob/main/%E9%98%B6%E6%AE%B5%E4%B8%89/JS%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0%F0%9F%A4%97.md)
 
-[静态网页作品链接
+[静态网页作品链接](https://yclsxg.github.io/web-page/)
 
 [页面编后感]
 
