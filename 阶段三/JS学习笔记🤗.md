@@ -231,6 +231,6 @@ console. log(PI);
 
 ## 参考资料
 
-1. [黑马程序员]([全网首发AI+JavaWeb开发入门，Tlias教学管理系统项目实战全套视频教程，从需求分析、设计、前后端开发、测试、程序优化到项目部署一套搞定_哔哩哔哩_bilibili](https://www.bilibili.com/video/BV1yGydYEE3H/?spm_id_from=333.1387.favlist.content.click&vd_source=a779be866f31877fe3187c2a91195532))
+1. [黑马程序员](https://www.bilibili.com/video/BV1yGydYEE3H/?spm_id_from=333.1387.favlist.content.click&vd_source=a779be866f31877fe3187c2a91195532)
 
    
