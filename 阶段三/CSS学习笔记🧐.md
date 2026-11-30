@@ -18,10 +18,10 @@ CSS:负责网页的表现(页面元素的外观、位置等页面样式，如:�
 
 ### HTML页面中引入CSS方式
 
-- 行内样式:<h1 style="...">
+- 行内样式:
 
-  - 定义标签用style，**对当前指定标签生效,**复用性差
-  - <span style="color:  ; font-size: 12px;"></span>
+  - 定义标签用style，对当前指定标签生效,复用性差
+  - <span 标签style="color: 颜色 ; font-size:尺寸 12px;"></span>
 
 - 内部样式:<style>...</style>
 
