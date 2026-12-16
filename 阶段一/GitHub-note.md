@@ -26,7 +26,7 @@ Geek翻译过来就是极客，是一群喜欢把问题抛根问底的人🤔，
 
 ### 二、对GitHub的了解
 
-[Github学习视频](#https://v.douyin.com/GUUGw47t59U/:4pmAgo:/z@G.II07/01)
+[Github学习视频](https://v.douyin.com/GUUGw47t59U/:4pmAgo:/z@G.II07/01)
 
 通过这个视频的学习我了解到😁
 
