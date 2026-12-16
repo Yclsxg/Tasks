@@ -1,3 +1,4 @@
+
 # 我的GitHub学习笔记🤓
 
 ## 学习内容的目录
@@ -25,10 +26,14 @@ Geek翻译过来就是极客，是一群喜欢把问题抛根问底的人🤔，
 
 ### 二、对GitHub的了解
 
-https://v.douyin.com/GUUGw47t59U/ :4pm Ago:/ z@G.II 07/01 
+[Github学习视频](#https://v.douyin.com/GUUGw47t59U/:4pmAgo:/z@G.II07/01)
+
 通过这个视频的学习我了解到😁
+
 1️⃣什么是GitHub？
+
 1.最全的免费软件和资源库
+
 2.开源/共建自己的软件和开发资源
 
 2️⃣对GitHub上词汇的理解
