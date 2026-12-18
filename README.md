@@ -31,13 +31,13 @@
 
 [JavaScript 学习笔记](https://github.com/Yclsxg/Tasks/blob/main/%E9%98%B6%E6%AE%B5%E4%B8%89/JS%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0%F0%9F%A4%97.md)
 
-[静态网页作品链接](https://yclsxg.github.io/web-page/)
+[静态网页作品链接](https://github.com/Yclsxg/web-pag/deployments/github-pages)
 
 [页面编后感](https://github.com/Yclsxg/Tasks/blob/main/%E9%98%B6%E6%AE%B5%E4%B8%89/%E9%A1%B5%E9%9D%A2%E7%BC%96%E5%90%8E%E6%84%9F.md)
 
 4️⃣阶段四
 
-[复刻网站链接](https://yclsxg.github.io/GEEK-web-page/)
+[复刻网站链接](https://yclsxg.github.io/Yclsxg-GEEK-web-page/)
 
 [页面编后感](https://github.com/Yclsxg/Tasks/blob/main/%E9%98%B6%E6%AE%B5%E5%9B%9B/%E5%A4%8D%E5%88%BBgeek%E7%BD%91%E9%A1%B5%E7%BC%96%E5%90%8E%E6%84%9F.md)
 
